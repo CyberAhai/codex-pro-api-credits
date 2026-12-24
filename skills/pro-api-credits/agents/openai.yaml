@@ -1,0 +1,6 @@
+interface:
+  display_name: "Pro API 赠金助手"
+  short_description: "核验 ChatGPT Pro 赠金资格、首次领取和续费后到账记录"
+  default_prompt: "用 $pro-api-credits 核查我的 Pro 赠金和到账记录。"
+policy:
+  allow_implicit_invocation: false
