@@ -1,4 +1,35 @@
-# Pro API 赠金助手 · Codex Skill
+# ChatGPT Pro 与 Google AI Pro 赠金助手
+
+两款独立的中文 Codex Skill。只安装需要的那款即可。默认只读，安装不会领取赠金或开通付费服务。
+
+| 会员 | 完整周期参考额度 | 到账位置 |
+|---|---|---|
+| [ChatGPT Pro 100](skills/pro-api-credits/SKILL.md) | US$100，首期按剩余账期折算 | OpenAI API 组织的 Credit grants |
+| [Google AI Pro](skills/google-ai-pro-credits/SKILL.md) | 每月 US$10 | Google Cloud 结算账户的 Credits |
+
+## Google AI Pro 使用指南
+
+先用同一 Google 账号登录 [Google One](https://one.google.com/)、[开发者权益页](https://me.developers.google.com/benefits) 和 [Cloud Billing](https://console.cloud.google.com/billing)。在 Codex 粘贴以下安装指令。
+
+~~~text
+$skill-installer 请从 https://github.com/CyberAhai/codex-pro-api-credits/tree/main/skills/google-ai-pro-credits 安装 google-ai-pro-credits。只安装，不操作账单。
+~~~
+
+重启 Codex 后任选一条运行。
+
+~~~text
+$google-ai-pro-credits 只读核对本月 Google AI Pro 赠金，确认到账和 Gemini API 抵扣条件。
+~~~
+
+~~~text
+$google-ai-pro-credits 帮我领取本期 Google Cloud 开发者赠金。先展示金额和结算账户，等我确认再提交。不要开启自动应用。需要预付或绑卡时停下。
+~~~
+
+**怎么看结果？** 权益页有卡片表示可查权益。结算账户中匹配到本期发放明细才能确认到账。若已到账但 Gemini API 无法抵扣，检查项目是否使用同一个结算账户，以及 Prepay 余额是否有效。不要为测试而充值。月度周期按首次激活开发者权益的日期计算。详见 [Google 官方说明](https://developers.google.com/profile/help/benefits)。
+
+## ChatGPT Pro 使用指南
+
+付费订阅需有效且满 7 天。试用和赠送订阅不适用。两端邮箱要一致，领取人须拥有订阅和接收赠金的 API 组织。
 
 用 Codex 查看 ChatGPT Pro 会员的 API 赠金、确认首次关联，并在每次续费后核对本期实际发放记录。中文操作，支持多账号分开核验。社区项目，与 OpenAI 无隶属关系。
 
@@ -28,7 +59,7 @@ git clone https://github.com/CyberAhai/codex-pro-api-credits.git
 $pro-api-credits 检查当前 Pro 会员的赠金资格。如果没有激活，帮我首次领取。先列出目标组织、预计金额和限制，等我确认再绑定。已激活则直接核验到账。
 ~~~
 
-核对组织是否属于自己。若现有工作流依赖该组织的 API Key 使用 Codex，请先阅读领取页限制，可能连该组织的付费用量也会受到限制。通过 ChatGPT 订阅登录 Codex 的用量独立计算。不要为排查问题随意解绑。
+核对组织是否属于自己。若现有工作流依赖该组织的 API Key 使用 Codex，请先阅读领取页限制，这项赠金不支持通过 API Key 使用 Codex。通过 ChatGPT 订阅登录 Codex 的用量独立计算。不要为排查问题随意解绑。
 
 确认后查看 [Credit grants](https://platform.openai.com/settings/organization/billing/credit-grants)。例如某笔当期赠金发放 100 美元、剩余 82 美元，代表本期已用 18 美元。只有总余额或“已连接”提示时，仍需核对当期明细。
 

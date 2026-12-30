@@ -1,0 +1,6 @@
+interface:
+  display_name: "Google AI Pro 开发者赠金助手"
+  short_description: "检查 Google Cloud 月度赠金资格、单次领取及 Gemini API 抵扣条件"
+  default_prompt: "用 $google-ai-pro-credits 只读检查我的本期开发者赠金和到账状态。"
+policy:
+  allow_implicit_invocation: false
